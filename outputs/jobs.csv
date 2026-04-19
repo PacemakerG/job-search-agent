@@ -1,0 +1,535 @@
+title,company,location,salary,tech_tags,requirements,source,job_url
+大模型算法工程师-IT,字节跳动,深圳,未公开,Agent|CV|Java|LLM|ML|NLP|PaddlePaddle|PyTorch|Python|Recommendation|Search|TensorFlow,"1、2026届获得本科及以上学历，计算机、数学及相关专业；
+2、熟悉主流的BERT/GPT预训练模型，熟悉其基本原理及应用场景；
+3、了解以下一个或多个场景中常见的深度学习算法：推荐系统、广告系统、自然语言处理、计算机视觉；
+4、精通以下至少一种编程语言：Java，Python，Go；了解至少一种主流框架：PyTorch、TensorFlow、PaddlePaddle；
+5、具有独立解决问题的能力，良好的团队合作意识和沟通能力；
+6、有较强的编码能力及算法实现能力，有强烈的技术好奇心、自驱力和进取心，能及时关注和学习业界最佳实践。",jobs.bytedance.com,https://jobs.bytedance.com/campus/position/7530863038918265096/detail
+上海-AI异构计算工程师(J85921),百度,上海市,未公开,CUDA|LLM|ML|PaddlePaddle|PyTorch|Python|TensorFlow,"-热爱编程和深度学习框架架构技术，精通C++/Python，具备快速学习能力；
+-具有独立开发能力，对AI算法和主流框架有丰富的应用和二次开发经验；
+-精通GPU/ARM/MIPS/DSP等任意异构计算平台；
+-精通计算机体系结构，有汇编级别开发经验；
+-有探索精神和出色的团队协作及沟通能力；
+具有以下条件者优先：
+-精通PaddlePaddle、Pytorch、TensorFlow等开源框架，做过源码级优化移植等工作；
+-对分布式计算有深入理解，特别是通信策略在AI计算中的应用；
+-熟练使用Cublas、Cudnn、MIopen、OpenBlas、MKL、Eigen等主流计算库；
+-精通CUDA、OpenCL和ARM-GPU等开发，有过并行计算优化协同开发经验；
+-熟悉AI training通信过程，熟悉MPI、NCCL、RDMA、GPU Direct等通信技术；
+-精通常用硬件平台性能分析工具链，如CodeXL\NVVP\GPA等；
+-精通LLVM、SVM等编译优化原理和具备相关实践经验；
+-有Linux内核相关开发和优化经验。",talent.baidu.com,https://talent.baidu.com/jobs/detail/GRADUATE/2712b6b5-0973-4465-8846-91a0e063515e
+上海-AI推理框架研发工程师（昆仑芯）(J86078),百度,上海市,未公开,ML|PaddlePaddle|PyTorch,"-求实，自驱，敬业，有良好的团队能力，并深度学习相关领域感兴趣
+-有深度学习算法，框架开发或优化经验
+-或者有TF, PYTORCH内部开发经验
+-或者有XLA, GLOW, NGRAPH等类似深度学习软件栈的开发工作
+-有深度学习软件PADDLE LITE或者TVM开发经验优先考虑
+-有AI模型性能调优，量化和稀疏化经验的优先考虑
+-精通C/C++，熟悉Linux或者WINDOWS开发和调试",talent.baidu.com,https://talent.baidu.com/jobs/detail/GRADUATE/85f042f0-ab56-4ff8-8d32-70ee973fdfc0
+上海-AI芯片驱动工程师（昆仑芯）(J86075),百度,上海市,未公开,CUDA,"-硕士及以上学历，C/C++基础扎实
+-熟悉CUDA API和CUDA软件层级，理解AI芯片常用机制如异步launch、异步DMA、多stream、事件event等
+-熟悉计算机组成原理和x86、arm体系结构，有硬件中断控制器、SMMU开发经验者优先",talent.baidu.com,https://talent.baidu.com/jobs/detail/GRADUATE/cdfc58df-4855-4bef-8fd9-a976d8f6250d
+上海-AI训练框架研发工程师（昆仑芯）(J86084),百度,上海市,未公开,ML|PaddlePaddle|PyTorch|TensorFlow,"-计算机及计算机相关专业本科或本科以上学历
+-熟悉C/C++，良好的编程习惯，熟悉计算机基础算法和数据结构，熟悉 Linux 开发环境
+加分项：
+-有深度学习框架(Pytorch, Tensorflow, PaddlePaddle等)开发或使用经验者优先
+-熟悉MLPerf，有相关使用经验者优先
+-熟悉MPI、RDMA、GPU direct等技术者优先",talent.baidu.com,https://talent.baidu.com/jobs/detail/GRADUATE/34b77cac-8849-414a-8f68-851bc1b7d382
+上海-多模态理解算法研发工程师(J85939),百度,上海市,未公开,CV|ML|Multimodal|PaddlePaddle|PyTorch|Python,"1、掌握计算机视觉和图像处理算法、常用深度学习算法，并在如下一个或多个相关方向有深入研究：多模态模型训练、文档多模态、开放域目标检测、模型压缩小型化等
+2、熟悉掌握C/C++、脚本语言编程(如Python、Shell等)、常用深度学习框架（例如：Pytorch、PaddlePaddle）
+3、具有良好的沟通能力，和良好的团队合作精神
+4、具有从事相关视觉、多模态算法研发经验，有丰富的产品系统落地经验
+5、在国际顶会或期刊（例如：CVPR, ICCV, ECCV, NIPS, ICML, AAAI, TPAMI, IJCV等）发表过论文者优先",talent.baidu.com,https://talent.baidu.com/jobs/detail/GRADUATE/2ca7ebfa-d532-4d6e-a26a-8da998f43950
+上海-大模型推理架构研发工程师(J86766),百度,上海市,未公开,LLM|ML|PaddlePaddle|Python|Search|TensorFlow,"-热爱编程，精通C++/Python
+-具有独立开发能力，对AI算法和主流框架有丰富的应用或开发经验
+-精通GPU/ARM/MIPS/DSP等任意异构计算平台
+-精通计算机体系结构，有汇编级别开发经验
+-精通GPU/ARM/MIPS/DSP等异构计算平台的通信库
+软素质：
+-目标驱动，并有探索精神
+-团队协作及沟通能力
+-具备分析和解决问题的能力
+-有极强的学习能力和知识迁移能力
+具有以下条件者优先：
+-精通PaddlePaddle、Caffe/Caffe2、MXNET、TensorFlow等开源框架，做过源码级优化移植等工作",talent.baidu.com,https://talent.baidu.com/jobs/detail/GRADUATE/32bf9c8c-6082-4ff2-85df-67e33c739e63
+上海-大模型算法工程师(J86602),百度,上海市,未公开,CV|LLM|ML|Multimodal|NLP|RL,"-计算机相关专业，对大模型有兴趣、有信念、有激情；发表过高水平论文的优先
+-动手实践能力强，有Pretrain/SFT/RL等经验者优先，有Github相关项目、竞赛项目者优先
+-深入研究或参与过主流大模型项目优先
+-熟悉多模态常用算法，包括但不限于InternVL,llava,mini-Gemini,Qwen-VL,Shikra等
+-动手实践能力强，有多模态模型预训练经验者优先
+-责任心强，积极主动，有良好的沟通能力和团队合作能力",talent.baidu.com,https://talent.baidu.com/jobs/detail/GRADUATE/3cad3d9e-1a2c-4590-9b3d-98b38e4d3c26
+上海-大模型算法研发工程师(J86781),百度,上海市,未公开,CV|LLM|ML|Multimodal|NLP|PaddlePaddle|PyTorch|Python|TensorFlow,"-具备大模型预训练、对齐、任务调优等实际经验的优先
+-有一定的学术能力，发表过AI顶会论文、算法竞赛获奖或参与大模型开源项目优先
+-具备机器学习/深度学习/自然语言处理/计算机视觉视觉的理论背景和实践经验
+-熟练掌握Python编程语言以及Pytorch、Tensorflow、PaddlePaddle等其中一项深度学习开发框架
+-具有较好的团队沟通合作能力、分析问题和解决问题的能力，有责任心和自驱力",talent.baidu.com,https://talent.baidu.com/jobs/detail/GRADUATE/02c1edd4-d023-48c1-adb0-cc30d6d82527
+上海-深度学习高性能计算研发工程师（昆仑芯）(J86082),百度,上海市,未公开,CUDA|CV|ML|NLP|PaddlePaddle|PyTorch|Python|Recommendation|TensorFlow,"-计算机相关专业，有C/C++/Python基础，熟悉linux开发环境
+-有深度学习框架(Pytorch, Tensorflow, PaddlePaddle等)使用经验优先
+-熟悉CUDA，OpenCL等高性能计算编程经验优先
+-有推荐系统，语音，自然语言处理，视觉等应用系统优化经验优先",talent.baidu.com,https://talent.baidu.com/jobs/detail/GRADUATE/0935f9cd-42bd-4f2f-9beb-e1d5318946a9
+上海-跨模态生成算法研发工程师(J86788),百度,上海市,未公开,CV|ML|Multimodal|NLP|PaddlePaddle|PyTorch|TensorFlow,"-深度学习/机器学习、计算机视觉、多模态学习、自然语言处理等相关专业
+-熟练掌握深度学习技术和基础理论，熟练使用pytorch/tensorflow/paddlepaddle等至少一种主流深度学习框架
+-能够独立实现前沿模型，有CV/NLP/ML顶会发表经验者（CVPR/ICCV/ECCV/AAAI/ACL/EMNLP/NeurIPS等）优先
+-对多模态学习有深入理解和实践，有数字人、多模态预训练、图像/视频/3D生成方向经验者优先
+-具备极强的代码能力，编程比赛和学术评测竞赛高名次（ACM/Kaggle等）者优先
+-有良好的自我学习能力及自驱力，对前沿领域有强探索欲，有团队合作精神",talent.baidu.com,https://talent.baidu.com/jobs/detail/GRADUATE/2b9f665c-95dc-4559-add9-0a90c63b1d67
+ACG模型研发-大模型算法工程师-2026AIDU(J85304),百度,北京市,未公开,CV|LLM|ML|Multimodal|NLP|RL,"-计算机相关专业，对大模型有兴趣、有信念、有激情；发表过高水平论文的优先；
+-动手实践能力强，有Pretrain/SFT/RL等经验者优先，有Github相关项目、竞赛项目者优先；
+-深入研究或参与过主流大模型项目优先；
+-熟悉多模态常用算法，包括但不限于InternVL,llava,mini-Gemini,Qwen-VL,Shikra等；
+-动手实践能力强，有多模态模型预训练经验者优先；
+-责任心强，积极主动，有良好的沟通能力和团队合作能力。",talent.baidu.com,https://talent.baidu.com/jobs/detail/GRADUATE/bf4c44fc-2a6a-473b-998f-6aad6fa99c64
+AIGC-多模态模型研发工程师-2026AIDU(J85314),百度,北京市,未公开,AIGC|CV|LLM|ML|Multimodal|PyTorch,"-博士及以上学历；
+-熟悉扩散模型/多模态大模型的相关领域知识和相关技术；
+-对至少一种主流开源模型结构有比较深入的了解如：Qwen、FLUX、Wanx2.1等；
+-熟练使用pytorch，有较强论文复现能力；
+-拥有多模态、扩散模型相关领域顶会论文、高star开源项目者优先；
+-有多模态、扩散模型训练、蒸馏经验的优先，如：视频生成模型蒸馏经验；
+-热爱技术、有较强的学习能力、复杂问题归纳梳理能力；
+-追求极致，用于创新，对问题刨根问底的心态。",talent.baidu.com,https://talent.baidu.com/jobs/detail/GRADUATE/a643faf6-c9ed-4652-bde2-6c964c2b5818
+AI搜索-大模型算法工程师-2026AIDU(J85320),百度,北京市,未公开,LLM|ML|Search,"-扎实的机器学习基础，具备创新能力与优秀的编程能力，熟悉大模型算法；
+-在国际顶会或顶级期刊发表过高质量论文；
+-对AI技术的落地应用充满激情。",talent.baidu.com,https://talent.baidu.com/jobs/detail/GRADUATE/2d73da83-2b99-4e76-8177-2f5b941fa95d
+AI计算部-大模型基础设施工程师-2026AIDU(J85290),百度,北京市,未公开,CUDA|LLM|ML|PyTorch,"-计算机、电子或自动化等计算机和人工智能相关专业应届博士/硕士毕业生；
+-熟练掌握PyTorch，有正式的项目研发经验；熟悉C++和CUDA编程；
+-了解大模型训练和推理常见的框架以及关键技术，有实际项目经验者优先；
+加分项：
+-有大规模超算集群或者AI集群系统软件开发经验，支持过大规模并行计算或者AI任务；
+-了解大规模超算集群或AI集群互联系统架构，有高性能互联网络相关软硬件设计与研发经验；
+-参与过较流行的AI开源项目（PyTorch、Megatron、vLLM等），或者具备个人开源项目经验；
+-有非常高的意愿钻研体系结构和基础设施相关技术，追求算法与算力协同优化。",talent.baidu.com,https://talent.baidu.com/jobs/detail/GRADUATE/d3a1a2f0-347f-4964-a0d8-7f70389fd2d7
+Feed推荐架构-大模型基础架构工程师-2026AIDU(J85308),百度,北京市,未公开,LLM|ML|PaddlePaddle|PyTorch|Recommendation|Search|TensorFlow,"-计算机软件或相关专业本科以上学历；
+-有Linux/Unix下开发经验，熟悉多线程编程、网络编程，熟悉脚本编程；具有模型推理优化、分布式训练、GPU编程等经验者优先；
+-对数据结构和算法设计有较为深刻的理解，熟悉C/C++程序开发，有一定的高并发系统设计经验；
+-熟悉Tensorflow, PaddlePaddle, PyTorch等深度学习框架的优先；
+-有推荐、搜索、广告产品工程架构研发相关专业背景或者经验者优先；
+-优秀的分析问题和解决问题的能力，对解决具有挑战性问题充满激情；
+-思路清晰，具备良好的沟通能力和理解能力；
+-工作积极主动，具有强烈的责任心；
+-良好的团队合作精神。",talent.baidu.com,https://talent.baidu.com/jobs/detail/GRADUATE/3c50ce6a-4851-461f-bc6a-b5f0e2c3e5fb
+健康事业部-多模态大模型算法工程师-2026AIDU(J85503),百度,北京市,未公开,AIGC|CV|LLM|ML|Multimodal|NLP|Recommendation|Search,"-计算机科学、人工智能、电子工程、数学等相关专业TOP院校统招硕士及以上学历；
+-熟悉深度学习理论和算法，尤其是在多模态模型领域有研究或项目经验；
+-具备图像处理、自然语言处理、语音识别等至少一个领域的实践经验，熟悉主流模型；
+-具有良好的数理基础和研究型工作经验，能够独立分析和解决技术问题；
+-具备优秀的团队合作精神和沟通能力，保持对新事物的好奇心，有强烈的责任心和自驱能力；
+-发表过高水平会议、期刊论文或在ACM、Kaggle等竞赛中取得优异成绩者优先。",talent.baidu.com,https://talent.baidu.com/jobs/detail/GRADUATE/31da93c6-1616-449a-b0ff-f1f56c5d4df6
+北京-AI异构计算工程师(J86020),百度,北京市,未公开,CUDA|LLM|ML|PaddlePaddle|PyTorch|Python|TensorFlow,"-热爱编程和深度学习框架架构技术，精通C++/Python，具备快速学习能力；
+-具有独立开发能力，对AI算法和主流框架有丰富的应用和二次开发经验；
+-精通GPU/ARM/MIPS/DSP等任意异构计算平台；
+-精通计算机体系结构，有汇编级别开发经验；
+-有探索精神和出色的团队协作及沟通能力；
+具有以下条件者优先：
+-精通PaddlePaddle、Pytorch、TensorFlow等开源框架，做过源码级优化移植等工作；
+-对分布式计算有深入理解，特别是通信策略在AI计算中的应用；
+-熟练使用Cublas、Cudnn、MIopen、OpenBlas、MKL、Eigen等主流计算库；
+-精通CUDA、OpenCL和ARM-GPU等开发，有过并行计算优化协同开发经验；
+-熟悉AI training通信过程，熟悉MPI、NCCL、RDMA、GPU Direct等通信技术；
+-精通常用硬件平台性能分析工具链，如CodeXL\NVVP\GPA等；
+-精通LLVM、SVM等编译优化原理和具备相关实践经验；
+-有Linux内核相关开发和优化经验。",talent.baidu.com,https://talent.baidu.com/jobs/detail/GRADUATE/3378548b-c07d-487b-920d-f4a7c4926577
+北京-AI推理框架研发工程师（昆仑芯）(J86076),百度,北京市,未公开,ML|PaddlePaddle|PyTorch,"-求实，自驱，敬业，有良好的团队能力，并深度学习相关领域感兴趣
+-有深度学习算法，框架开发或优化经验
+-或者有TF, PYTORCH内部开发经验
+-或者有XLA, GLOW, NGRAPH等类似深度学习软件栈的开发工作
+-有深度学习软件PADDLE LITE或者TVM开发经验优先考虑
+-有AI模型性能调优，量化和稀疏化经验的优先考虑
+-精通C/C++，熟悉Linux或者WINDOWS开发和调试",talent.baidu.com,https://talent.baidu.com/jobs/detail/GRADUATE/e16308ab-9c42-47a9-84bc-77acf7a1b552
+北京-AI训练框架研发工程师（昆仑芯）(J86085),百度,北京市,未公开,ML|PaddlePaddle|PyTorch|TensorFlow,"-计算机及计算机相关专业本科或本科以上学历
+-熟悉C/C++，良好的编程习惯，熟悉计算机基础算法和数据结构，熟悉 Linux 开发环境
+加分项：
+-有深度学习框架(Pytorch, Tensorflow, PaddlePaddle等)开发或使用经验者优先
+-熟悉MLPerf，有相关使用经验者优先
+-熟悉MPI、RDMA、GPU direct等技术者优先",talent.baidu.com,https://talent.baidu.com/jobs/detail/GRADUATE/fd912cdf-a897-4d4f-8a4c-f109cbeed612
+北京-代码大模型算法工程师（文心一言）(J86752),百度,北京市,未公开,Agent|LLM|RL,"-具有优秀的代码能力和算法功底，在ACM/ICPC/NOI/IOI/Top coder 等比赛获奖者优先；
+-熟悉大模型领域的数据工程建设、预训练、SFT、RLHF等流程，具备实操经验及项目实践者优先
+-有一定的学术能力，发表过AI顶会论文或参与大模型开源项目者优先",talent.baidu.com,https://talent.baidu.com/jobs/detail/GRADUATE/ae8fe09b-28a4-4005-ba5d-b6b272be190d
+北京-多模态理解算法研发工程师(J86054),百度,北京市,未公开,CV|ML|Multimodal|PaddlePaddle|PyTorch|Python,"1、掌握计算机视觉和图像处理算法、常用深度学习算法，并在如下一个或多个相关方向有深入研究：多模态模型训练、文档多模态、开放域目标检测、模型压缩小型化等
+2、熟悉掌握C/C++、脚本语言编程(如Python、Shell等)、常用深度学习框架（例如：Pytorch、PaddlePaddle）
+3、具有良好的沟通能力，和良好的团队合作精神
+4、具有从事相关视觉、多模态算法研发经验，有丰富的产品系统落地经验
+5、在国际顶会或期刊（例如：CVPR, ICCV, ECCV, NIPS, ICML, AAAI, TPAMI, IJCV等）发表过论文者优先",talent.baidu.com,https://talent.baidu.com/jobs/detail/GRADUATE/bccfe3b4-033b-4aa1-a6ba-92686d726630
+北京-大模型AI数据训练师(J86134),百度,北京市,未公开,LLM|NLP,"-语言学、应用语言学、中文信息处理、计算语言学、心理学、经济管理、文学等相关专业优先
+-有语料库建设、对语言敏感等相关工作者优先
+-对AI技术感兴趣，关注过一些比较有名的AI语言模型，了解基础的原理
+-有良好的项目管理能力和项目推动能力，积极主动，善于沟通
+-知识面广，爱好广泛，有好奇心
+-学习能力和抗压能力强，认真细心、踏实负责者优先",talent.baidu.com,https://talent.baidu.com/jobs/detail/GRADUATE/81b1bb5d-4ceb-4665-bc72-6b78fe612394
+北京-大模型RLHF强化学习算法工程师（文心一言）(J86751),百度,北京市,未公开,CV|LLM|ML|Multimodal|NLP|PaddlePaddle|PyTorch|Python|RL|TensorFlow,"任职资格
+-硕士以上学历，具备自然语言处理/计算机视觉视觉的理论背景和实践经验，在AI顶会发表LLM相关论文者优先；
+-深入理解大模型后训练相关技术并有一定实践经验，包括SFT/RLHF/RAILF/RM等，有强化学习相关工作经验者优先；
+-熟练掌握Python编程语言以及Pytorch、Tensorflow、PaddlePaddle等其中一项深度学习开发框架，有OpenRL、Verl等开源RL框架使用经验者优先
+-有较强的学术比赛经验或者在知名数据集的 Leaderboard 上排名靠前优先；
+-有较强的代码能力，有高质量的中大型项目或个人开源项目的经验优先；",talent.baidu.com,https://talent.baidu.com/jobs/detail/GRADUATE/152699f8-0154-416e-b439-4705da2a1f5a
+北京-大模型推理架构研发工程师(J86765),百度,北京市,未公开,LLM|ML|PaddlePaddle|Python|Search|TensorFlow,"-热爱编程，精通C++/Python
+-具有独立开发能力，对AI算法和主流框架有丰富的应用或开发经验
+-精通GPU/ARM/MIPS/DSP等任意异构计算平台
+-精通计算机体系结构，有汇编级别开发经验
+-精通GPU/ARM/MIPS/DSP等异构计算平台的通信库
+软素质：
+-目标驱动，并有探索精神
+-团队协作及沟通能力
+-具备分析和解决问题的能力
+-有极强的学习能力和知识迁移能力
+具有以下条件者优先：
+-精通PaddlePaddle、Caffe/Caffe2、MXNET、TensorFlow等开源框架，做过源码级优化移植等工作",talent.baidu.com,https://talent.baidu.com/jobs/detail/GRADUATE/716e1a47-8fa2-46a6-8782-6aa95aec75a0
+北京-大模型算法工程师(J86601),百度,北京市,未公开,CV|LLM|ML|Multimodal|NLP|RL,"-计算机相关专业，对大模型有兴趣、有信念、有激情；发表过高水平论文的优先
+-动手实践能力强，有Pretrain/SFT/RL等经验者优先，有Github相关项目、竞赛项目者优先
+-深入研究或参与过主流大模型项目优先
+-熟悉多模态常用算法，包括但不限于InternVL,llava,mini-Gemini,Qwen-VL,Shikra等
+-动手实践能力强，有多模态模型预训练经验者优先
+-责任心强，积极主动，有良好的沟通能力和团队合作能力",talent.baidu.com,https://talent.baidu.com/jobs/detail/GRADUATE/3afaf845-30e1-4f0c-984c-56cf9bbcf8fd
+北京-大模型算法工程师（文心一言）(J86257),百度,北京市,未公开,CV|LLM|ML|NLP|PaddlePaddle|PyTorch|Python|TensorFlow,"-具备机器学习/深度学习/自然语言处理/计算机视觉视觉的理论背景和实践经验
+-熟练掌握Python编程语言以及Pytorch、Tensorflow、PaddlePaddle等其中一项深度学习开发框架
+-具有较好的团队沟通合作能力、分析问题和解决问题的能力
+-熟练掌握预训练模型的算法原理和实现细节、有大规模模型预训练实践经验、发表相关顶会论文者优先
+-熟练掌握 Hadoop、Spark 等大数据处理框架
+加分项
+-有较强的竞赛成绩，获得过 ACM，NOI，NOIP 或其他商业代码竞赛的任意奖项
+-有较强的学术比赛经验或者在知名数据集的 Leaderboard 上排名靠前
+-有较强的代码能力，有高质量的中大型项目或个人开源项目的经验
+-有较强的钻研精神，对部分语言、系统、算法有深刻的探索和理解",talent.baidu.com,https://talent.baidu.com/jobs/detail/GRADUATE/a56dc718-a175-4442-b5b9-7109ad082867
+北京-大模型算法研发工程师(J86782),百度,北京市,未公开,CV|LLM|ML|Multimodal|NLP|PaddlePaddle|PyTorch|Python|TensorFlow,"-具备大模型预训练、对齐、任务调优等实际经验的优先
+-有一定的学术能力，发表过AI顶会论文、算法竞赛获奖或参与大模型开源项目优先
+-具备机器学习/深度学习/自然语言处理/计算机视觉视觉的理论背景和实践经验
+-熟练掌握Python编程语言以及Pytorch、Tensorflow、PaddlePaddle等其中一项深度学习开发框架
+-具有较好的团队沟通合作能力、分析问题和解决问题的能力，有责任心和自驱力",talent.baidu.com,https://talent.baidu.com/jobs/detail/GRADUATE/cb6b0d72-36bb-4c00-8b43-3c87e84fa790
+北京-大模型训练架构研发工程师(J86760),百度,北京市,未公开,CUDA|LLM|ML|Multimodal|NLP|PaddlePaddle,"-热爱大模型训练技术或者深度学习框架技术
+-计算机软件或相关专业硕士及以上学历
+-有Linux/Unix下开发经验，熟悉多线程编程、网络编程
+-熟悉大模型训练技术（高性能，算法策略，集群容错）或优化技术熟悉CUDA编程，高性能优化者优先
+-了解飞桨或其他深度学习分布式训练框架技术如DeepSpeed，Megatron等经验者优先
+-优秀的分析问题和解决问题的能力，对解决具有挑战性问题充满激情
+-思路清晰，具备良好的沟通能力和理解能力
+-工作积极主动，具有强烈的责任心
+-良好的团队合作精神",talent.baidu.com,https://talent.baidu.com/jobs/detail/GRADUATE/247af266-7b87-43c9-893d-6011d31971ce
+北京-强化学习架构研发工程师(J86773),百度,北京市,未公开,CV|LLM|ML|Multimodal|NLP|PaddlePaddle|PyTorch|Python|RL|TensorFlow,"任职资格
+-硕士以上学习，具备自然语言处理/计算机视觉视觉的理论背景和实践经验，在AI顶会发表LLM相关论文者优先；
+-深入理解大模型后训练相关技术并有一定实践经验，包括SFT/RLHF/RAILF/RM等，有强化学习相关工作经验者优先；
+-熟练掌握Python编程语言以及Pytorch、Tensorflow、PaddlePaddle等其中一项深度学习开发框架，有OpenRL、Verl等开源RL框架使用经验者优先
+-有较强的学术比赛经验或者在知名数据集的 Leaderboard 上排名靠前优先；
+-有较强的代码能力，有高质量的中大型项目或个人开源项目的经验优先；",talent.baidu.com,https://talent.baidu.com/jobs/detail/GRADUATE/ffbde7f4-c5ad-4689-84f6-5b0530f26d0a
+北京-智能体算法工程师(J88885),百度,北京市,未公开,Agent|LLM|ML|PaddlePaddle|PyTorch|Python|RL|Recommendation,"-熟悉常用机器学习框架paddlepaddle、pytorch等，能够快速将策略算法进行实现
+-熟悉以下一个或多个技术方向，大模型训练&调优、强化学习、类O1的推理模型构建，了解前沿进展并有实战经验
+-熟悉Linux开发环境，精通C+/go/python至少一种编程语言，有扎实的算法和数据结构功底
+-良好的问题解决能力、团队合作意识和沟通能力，有相关业务场景实践经验者优先
+-在计算机科学高水平会议或期刊(CCF-A/B/C类)发表过论文或者有竞赛成果者优先",talent.baidu.com,https://talent.baidu.com/jobs/detail/GRADUATE/00398228-fdaa-45fa-a6d0-f4847dc6be0f
+北京-机器学习/数据挖掘/自然语言处理工程师(J86207),百度,北京市,未公开,Data Mining|Java|ML|NLP|Python|RL|Recommendation|Search,"-热爱互联网，对技术研究和应用抱有浓厚的兴趣，有强烈的上进心和求知欲，善于学习和运用新知识
+-具有以下一个或多个领域的理论背景和实践经验：机器学习/数据挖掘/深度学习/信息检索/自然语言处理/机制设计/博弈论
+-至少精通一门编程语言，熟悉网络编程、多线程、分布式编程技术，对数据结构和算法设计有较为深刻的理解
+-良好的逻辑思维能力，对数据敏感，能够发现关键数据、抓住核心问题
+-较强的沟通能力和逻辑表达能力，具备良好的团队合作精神和主动沟通意识
+ 具有以下条件者优先：
+-具有以下一个或多个领域的理论背景和实践经验，包括机器学习/深度学习/强化学习/自然语言处理/推荐系统/信息检索等
+-深入理解机器学习常用组件（全连接神经网络，CNN等）的原理，有1年以上机器学习相关项目或研究经验
+-熟练掌握常用数据结构及算法
+-熟悉JAVA/C++等语言编程，有一定编程经验
+-熟练使用至少一门脚本语言，如python，linux shell等
+-熟悉linux操作系统，能胜任在linux操作系统上工作
+-熟练使用sql语言进行常用的数据库操作
+-有强烈的责任心和团队配合意识及能力，并有较强的解决问题能力
+-熟悉海量数据处理、最优化算法、分布式计算或高性能并行计算，有相关项目经验",talent.baidu.com,https://talent.baidu.com/jobs/detail/GRADUATE/eadd0919-b00c-419d-81fe-b46fd3ee4bea
+北京-深度学习模型压缩算法工程师(J86239),百度,北京市,未公开,CV|LLM|ML|NLP|PaddlePaddle|PyTorch|Python|TensorFlow,"-本科及以上学历，计算机、数学和统计等相关专业
+-具备深度学习技术理论基础，有CV或NLP相关算法开发经验
+-熟练掌握Python、C/C++，有较强的工程实现能力，熟悉至少一个常用深度学习框架（如PaddlePaddle，PyTorch，TensorFlow）
+-有责任心，自我驱动，良好的团队合作和沟通能力
+-有模型部署和推理性能优化经验者优先
+-有大模型压缩或小型化模型设计经验者优先
+-有优秀开源项目经历优先",talent.baidu.com,https://talent.baidu.com/jobs/detail/GRADUATE/e11d3add-3efd-430c-8364-6551e2decdad
+北京-计算机视觉算法研发工程师(J86219),百度,北京市,未公开,CV|ML|Python|RL|Search,"-创造性思维，富有想象力，有推进人工智能的理想和使命感
+-掌握计算机视觉和图像处理基本算法，并在如下一个或多个相关方向有较深入研究：移动图像技术应用、图像内容搜索、人脸检测识别、图像分类标注、OCR、增强现实、图像质量评价、图像处理、3D视觉 (如,Stereo,SLAM,VIO,SfM)、三维数据分析（如Semantic Segmentation,3D Reconstruction，Vision for graphics）、嵌入式优化 （FPGA，Arm programming）、机器人相关技术（如multi-sensor fusion，路径规划,控制）等
+-了解机器学习基本算法，如分类、回归、聚类、概率模型等
+-熟悉和掌握C/C++和脚本语言编程(如Shell, Python, Perl等）
+-具有良好的沟通能力，和良好的团队合作精神
+-有相关实践经验者优先",talent.baidu.com,https://talent.baidu.com/jobs/detail/GRADUATE/2a8a5ffb-effd-4286-a87e-726990cdc236
+北京-语音算法研发工程师(J86779),百度,北京市,未公开,CV|LLM|ML|Multimodal|NLP|PaddlePaddle|PyTorch|Python|TensorFlow,"-具备机器学习/深度学习/自然语言处理/语音处理/计算机视觉的理论背景和实践经验
+-熟练掌握Python编程语言以及Pytorch、Tensorflow、PaddlePaddle等其中一项深度学习开发框架
+-具有较好的团队沟通合作能力、分析问题和解决问题的能力
+-有较强的工程实践经验，发表行业顶级论文者优先
+加分项
+-获得过 ACM，NOI，NOIP 或其他商业代码竞赛的任意奖项
+-有较强的钻研精神，对部分语言、系统、算法有深刻的探索和理解",talent.baidu.com,https://talent.baidu.com/jobs/detail/GRADUATE/336fa323-b630-403d-b7a8-11a5ea9169f7
+北京-语音高性能计算研发工程师(J86786),百度,北京市,未公开,LLM|ML|Multimodal|NLP|PaddlePaddle|PyTorch,"-精通C/C++编程，有良好的编程习惯和扎实的算法基础
+-了解深度学习/LLM算法，熟悉主流大模型训练推理流程，熟悉Pytorch/Paddle等框架的加分
+-对高性能计算/分布式系统/异构计算/编译系统等有了解，有过mpi、gcc、gpu等开发经验加分
+-了解多线程加速、DSP相关移植、进程间通信，有过DSP的指令集以及加速方法开发经验的加分
+-优秀的分析问题和解决问题的能力，沟通能力、团队合作意识强，热爱挑战，踏实勤奋",talent.baidu.com,https://talent.baidu.com/jobs/detail/GRADUATE/ffd5ba41-1a83-4718-acf4-b295252774d2
+北京-跨模态生成算法研发工程师(J86790),百度,北京市,未公开,CV|ML|Multimodal|NLP|PaddlePaddle|PyTorch|TensorFlow,"-深度学习/机器学习、计算机视觉、多模态学习、自然语言处理等相关专业
+-熟练掌握深度学习技术和基础理论，熟练使用pytorch/tensorflow/paddlepaddle等至少一种主流深度学习框架
+-能够独立实现前沿模型，有CV/NLP/ML顶会发表经验者（CVPR/ICCV/ECCV/AAAI/ACL/EMNLP/NeurIPS等）优先
+-对多模态学习有深入理解和实践，有数字人、多模态预训练、图像/视频/3D生成方向经验者优先
+-具备极强的代码能力，编程比赛和学术评测竞赛高名次（ACM/Kaggle等）者优先
+-有良好的自我学习能力及自驱力，对前沿领域有强探索欲，有团队合作精神",talent.baidu.com,https://talent.baidu.com/jobs/detail/GRADUATE/74452bcb-9c35-491f-be0c-f61f1088d67d
+北京-跨模态算法研发工程师(J86193),百度,北京市,未公开,CV|ML|Multimodal|NLP|PaddlePaddle|PyTorch|TensorFlow,"-深度学习/机器学习、多模态学习、自然语言处理、计算机视觉等相关专业
+-熟练掌握深度学习技术和基础理论，熟练使用pytorch/tensorflow/paddlepaddle等至少一种主流深度学习框架
+-能够独立实现前沿模型，有NLP/CV/ML顶会发表经验者（ACL/EMNLP/CVPR/ICCV/NeurIPS等）优先
+-对多模态学习有深入理解和实践，有多模态预训练、图像生成、视频生成方向经验者优先
+-具备极强的代码能力，编程比赛和学术评测竞赛高名次（ACM/Kaggle等）者优先
+-有良好的自我学习能力及自驱力，对前沿领域有强探索欲，有团队合作精神",talent.baidu.com,https://talent.baidu.com/jobs/detail/GRADUATE/da11fb74-f903-4faa-970e-291dbc28214c
+北京-跨模态算法研发工程师（文心一言）(J86783),百度,北京市,未公开,CV|ML|Multimodal|NLP|PaddlePaddle|PyTorch|TensorFlow,"-深度学习/机器学习、多模态学习、自然语言处理、计算机视觉等相关专业
+-熟练掌握深度学习技术和基础理论，熟练使用pytorch/tensorflow/paddlepaddle等至少一种主流深度学习框架
+-能够独立实现前沿模型，有NLP/CV/ML顶会发表经验者（ACL/EMNLP/CVPR/ICCV/NeurIPS等）优先
+-对多模态学习有深入理解和实践，有多模态预训练、图像生成、视频生成方向经验者优先
+-具备极强的代码能力，编程比赛和学术评测竞赛高名次（ACM/Kaggle等）者优先
+-有良好的自我学习能力及自驱力，对前沿领域有强探索欲，有团队合作精神",talent.baidu.com,https://talent.baidu.com/jobs/detail/GRADUATE/03a0887f-5daa-4e22-9387-8d854c913bff
+基础模型-大模型算法工程师-2026AIDU(J85319),百度,北京市,未公开,LLM|ML|RL|Search,"-扎实的机器学习基础，具备创新能力与优秀的编程能力，熟悉大模型算法；
+-在国际顶会或顶级期刊发表过高质量论文；
+-对 LLM 的基础优化充满激情。",talent.baidu.com,https://talent.baidu.com/jobs/detail/GRADUATE/16775efe-821b-446a-92ac-f6effeaa4da4
+多模态-大模型算法工程师-2026AIDU(J85316),百度,北京市,未公开,CV|LLM|ML|Multimodal|Search,"-扎实的机器学习基础，具备创新能力与优秀的编程能力，熟悉大模型算法；
+-在国际顶会或顶级期刊发表过高质量论文；
+-对 LLM 的基础优化充满激情。",talent.baidu.com,https://talent.baidu.com/jobs/detail/GRADUATE/4a4acd6a-1197-49f2-84f3-b7ffe991d473
+搜索-模型架构工程师-2026AIDU(J85315),百度,北京市,未公开,CV|LLM|ML|PyTorch|Python|Search|TensorFlow,"-熟练掌握计算机体系结构、数据结构、分布式系统设计、高性能计算等基础知识，精通C/C++、Python等编程语言；
+-熟练掌握机器学习、深度学习核心算法（Transformer、GPT、BERT等）与主流框架（PyTorch、TensorFlow等）；
+-精通模型量化、蒸馏、剪枝等优化技术，具备大模型训练、推理实践经验，了解Megatron-LM、Dynamo等分布式训练/推理框架；
+-沟通表达能力优秀，具备良好的团队合作精神；在计算机领域顶会（如NeurIPS、ICML、CVPR等）发表过论文或有开源LLM项目贡献者优先﻿。",talent.baidu.com,https://talent.baidu.com/jobs/detail/GRADUATE/7ac2dc15-afea-4c79-a72f-d7e16ca321a6
+搜索-用户增长算法工程师-2026AIDU(J91381),百度,北京市,未公开,AIGC|Data Mining|ML|Recommendation|Search,"-具备优秀的编码能力和扎实的数据结构和算法功底
+-优秀的分析和解决问题的能力，对挑战性问题充满激情
+-良好的团队合作精神，较强的沟通能力
+-计算机相关专业硕士及以上学历，在机器学习领域会议或期刊以第一作者发表过文章",talent.baidu.com,https://talent.baidu.com/jobs/detail/GRADUATE/eed6c942-8095-4422-9a90-65ecad7edaa2
+数据平台-Data Agent 研发工程师-2026AIDU(J93348),百度,北京市,未公开,Agent|CV|LLM|ML|Multimodal|NLP|RL|Search,"-计算机科学、人工智能、机器学习等相关专业本科及以上学历
+-有AI相关开发经验和实践，有AI Agent或智能对话系统开发经验者优先
+-熟悉RAG技术栈，有实际项目经验（如基于LangChain、LlamaIndex等框架开发）
+-深入理解大模型的应用与优化，能结合业务场景设计高效Prompt或微调方案
+-熟悉Agent工作流（如AutoGPT、ReAct等），具备多Agent协同开发经验更佳
+-加分项：在GitHub、arXiv等平台有相关技术分享或开源项目；熟悉多模态Agent开发（如视觉-语言模型应用）",talent.baidu.com,https://talent.baidu.com/jobs/detail/GRADUATE/a4f02a9a-242d-49c0-ab10-7da4764f7502
+文小言-大模型应用算法工程师-2026AIDU(J85309),百度,北京市,未公开,AIGC|Agent|CV|Data Mining|LLM|ML|Multimodal|NLP|PyTorch|Python|RL|Recommendation|Search,"-计算机/数学相关专业硕士及以上学历，有相关互联网算法研发经验；
+-扎实的机器学习基础，精通Transformer、BERT、GPT等模型架构，有LLM微调、RLHF实战经验者优先；
+-熟练掌握Python/C++，具备大规模分布式训练经验，熟悉PyTorch框架；
+-具备完整的数据闭环能力：从特征工程、离线训练到在线服务全链路开发经验；
+-对AIGC产品有深刻理解，熟悉RAG、Agent等前沿技术落地场景，有千万级用户产品经验者优先；
+-出色的业务洞察力，能通过数据挖掘发现算法优化机会，主导过完整项目迭代者优先；
+-良好的沟通协作能力、独立分析和解决问题的能力，善于探索和应用AI领域前沿技术，推进技术进步。",talent.baidu.com,https://talent.baidu.com/jobs/detail/GRADUATE/64b498b3-098b-4951-8c32-9f4fe3fc96e8
+智能体-大模型策略工程师-2026AIDU(J85321),百度,北京市,未公开,Agent|LLM|ML|Multimodal|NLP|PaddlePaddle|PyTorch|Python|Search,"-有大模型调优、提示词工程等经验；
+-对深度学习、自然语言处理或多模态模型有深刻的理解；
+-熟练掌握至少一种深度学习框架（PaddlePaddle、pytorch等）；
+-熟练掌握Python/C++至少一门开发语言；
+-有机器学习、信息检索、自然语言处理等相关顶级会议论文者优先；
+-有强烈的上进心和求知欲，善于学习新事物，渴望用技术改变未来。",talent.baidu.com,https://talent.baidu.com/jobs/detail/GRADUATE/16a1037c-3536-4267-99f8-40748df8325a
+用户增长-AI算法工程师-2026AIDU(J85307),百度,北京市,未公开,Data Mining|LLM|ML|Multimodal|NLP|PaddlePaddle|PyTorch|Recommendation|TensorFlow,"-精通深度学习算法理论与实践；
+-熟悉基于大规模机器学习的搜广推算法应用优化；
+-具有大模型开发或finetune优化经验；
+-具有TensorFlow/Pytorch/paddle实际独立开发经验。",talent.baidu.com,https://talent.baidu.com/jobs/detail/GRADUATE/b040298d-6586-46bc-b1de-215e807a046e
+电商商业化-广告算法工程师-2026AIDU(J85306),百度,北京市,未公开,AIGC|CV|Data Mining|ML|NLP|Python|Recommendation|Search,"-具备大规模推荐系统的算法经验(算法设计和实现)，具备良好的团队合作精神，较强的沟通和协同能力，具备快速学习能力；
+-计算机或相关专业硕士及以上学历；
+-熟悉大规模数据挖掘、机器学习、自然语言处理、分布式计算等相关技术，并具备推荐/广告对口算法研究或实习工作经验；
+-熟悉C++、python语言编程，对数据结构和算法设计有较为深刻的理解；
+-优秀的分析和解决问题的能力，对挑战性问题充满激情。",talent.baidu.com,https://talent.baidu.com/jobs/detail/GRADUATE/feb83fb8-8bc0-4fa3-b61f-1ad5eeb34a70
+百度APP推荐-大模型应用算法工程师-2026AIDU(J85312),百度,北京市,未公开,AIGC|Agent|CV|Data Mining|LLM|ML|Multimodal|NLP|PyTorch|Python|RL|Recommendation|Search,"-计算机/数学相关专业硕士及以上学历，有相关互联网算法研发经验；
+-扎实的机器学习基础，精通Transformer、BERT、GPT等模型架构，有LLM微调、RLHF实战经验者优先；
+-熟练掌握Python/C++，具备大规模分布式训练经验，熟悉PyTorch框架；
+-具备完整的数据闭环能力：从特征工程、离线训练到在线服务全链路开发经验；
+-对AIGC产品有深刻理解，熟悉RAG、Agent等前沿技术落地场景，有千万级用户产品经验者优先；
+-出色的业务洞察力，能通过数据挖掘发现算法优化机会，主导过完整项目迭代者优先；
+-良好的沟通协作能力、独立分析和解决问题的能力，善于探索和应用AI领域前沿技术，推进技术进步。",talent.baidu.com,https://talent.baidu.com/jobs/detail/GRADUATE/0fad759a-c9b8-4f10-b955-c7606d3eff6f
+秒哒-大模型算法工程师-2026AIDU(J85305),百度,北京市,未公开,AIGC|Agent|LLM|ML|NLP|PaddlePaddle|PyTorch|Python|Search|TensorFlow,"-计算机、软件相关专业，具备扎实的编程能力和算法基础；对AI产品有信念，有热情，有充分的求知欲和好奇心；
+-熟悉主流大语言模型（如GPT、LLaMA、DeepSeek等）的原理和应用；
+-精通Python，熟悉深度学习框架（PaddlePaddle/PyTorch/TensorFlow）；
+-具备以下一项或多项经验：
+-CodingAgent设计开发
+-Prompt Engineering实践经验
+-大模型微调（Fine-tuning）经验
+-向量检索、知识库构建经验
+-LLM应用开发和策略实现经验",talent.baidu.com,https://talent.baidu.com/jobs/detail/GRADUATE/6919c18f-e8d7-49dd-b33f-7a7e0c66268d
+网盘文库-多模态大模型算法工程师-2026AIDU(J85311),百度,北京市,未公开,CV|LLM|ML|Multimodal|NLP|RL,"-包含但不限于计算机、信息工程、模式识别、人工智能、自动化、软件工程、电子工程、统计学、应用数学、物理学/量子计算、信息安全、信号与信息处理等专业的博士和优秀硕士；
+-精通Transformer/CLIP/Diffusion等技术，具备多模态预训练实战经验（图文/视频/3D等领域），熟悉MoE、模型蒸馏，深入理解对比学习、提示工程、RLHF等技术原理；
+-对新技术和新算法保持敏锐的触觉，具备快速学习和应用的能力；良好的沟通能力、团队合作精神以及较强的问题解决能力；
+-主导过大模型训练优化或模型调优，兼具工程实现能力与理论推导功底；
+-顶级会议论文（CVPR/ACL/ICML等）或开源项目核心贡献者优先。",talent.baidu.com,https://talent.baidu.com/jobs/detail/GRADUATE/8b75476c-5a06-4348-a325-1efacb6037e3
+网盘文库-大模型智能体架构工程师-2026AIDU(J85310),百度,北京市,未公开,Agent|CV|LLM|ML|RL,"-包含但不限于计算机、信息工程、模式识别、人工智能、自动化、软件工程、电子工程、统计学、应用数学、物理学/量子计算、信息安全、信号与信息处理等专业的博士和优秀硕士；
+-精通ReAct、AutoGPT等Agent范式及LangChain、AutoGen等开发框架，掌握LLM微调技术（LoRA/P-tuning）与强化学习算法（RFT/PPO/DPO）；
+-对新技术和新算法保持敏锐的触觉，具备快速学习和应用的能力；良好的沟通能力、团队合作精神以及较强的问题解决能力；
+-主导过大模型训练优化或模型调优，兼具工程实现能力与理论推导功底；
+-顶级会议论文（CVPR/ACL/ICML等）或开源项目核心贡献者优先。",talent.baidu.com,https://talent.baidu.com/jobs/detail/GRADUATE/5211e91c-0779-4a1a-8148-123d25c95dce
+语音-语音语言大模型算法工程师-2026AIDU(J85297),百度,北京市,未公开,CV|LLM|ML|Multimodal|NLP|PaddlePaddle|PyTorch|Python|TensorFlow,"-具备机器学习/深度学习/自然语言处理/语音处理/计算机视觉的理论背景和实践经验；
+-熟练掌握Python编程语言以及Pytorch、Tensorflow、PaddlePaddle等其中一项深度学习开发框架；
+-具有较好的团队沟通合作能力、分析问题和解决问题的能力；
+-有较强的工程实践经验，发表行业顶级论文者优先；
+加分项：
+-获得过 ACM，NOI，NOIP 或其他商业代码竞赛的任意奖项；
+-有较强的钻研精神，对部分语言、系统、算法有深刻的探索和理解。",talent.baidu.com,https://talent.baidu.com/jobs/detail/GRADUATE/b9c730e2-db22-4e77-9c92-7fe1d7953fc9
+昆仑芯片-芯片架构研发工程师-2026AIDU(J85288),百度,"北京市,上海市",未公开,ML,"-精通数字ASIC逻辑设计/综合/时序分析；
+-熟悉以下一个或多个技术方向：片上互联、片间互联、内存控制器、cache、SoC级性能分析；
+-熟悉常见AI模型算子，分布式推理及训练的典型workload；
+-加分项：参与过28nm或更先进工艺的芯片设计，有过复杂IP或SOC开发经验，有实际流片经验。",talent.baidu.com,https://talent.baidu.com/jobs/detail/GRADUATE/52fda0c5-ae30-4371-abd2-49acdd89f579
+昆仑芯片-高性能软件开发工程师-2026AIDU(J85289),百度,"北京市,上海市",未公开,ML|PaddlePaddle|PyTorch|TensorFlow,"-计算机及计算机相关专业硕士及以上学历；
+-熟悉C/C++，良好的编程习惯，熟悉计算机基础算法和数据结构，熟悉 Linux 开发环境，熟悉计算机体系结构；
+-有深度学习框架(Pytorch, Tensorflow, PaddlePaddle等)开发或使用经验者优先；
+-有GPU/NPU kernel开发的经验者优先；
+-熟悉MPI、RDMA、GPU direct等技术者优先。",talent.baidu.com,https://talent.baidu.com/jobs/detail/GRADUATE/ca41feff-183f-4580-b144-0140870a440a
+自动驾驶-基础模型研发工程师-2026AIDU(J85291),百度,"北京市,上海市",未公开,CV|LLM|ML|Multimodal|Python,"1.学历背景：
+-计算机科学、电子信息、自动化、车辆工程等相关专业全日制博士学历（或特别优秀的硕士）；
+-研究方向聚焦计算机视觉、深度学习、机器人等领域。
+2.技术能力：
+-熟悉主流深度学习框架，精通模型训练、调优及部署全流程；
+-具备大模型（如Transformer、多模态融合模型等）研发经验，熟悉分布式训练、混合精度加速等技术；
+-扎实的编程功底，熟练掌握Python/C++，具备高性能代码优化与复杂系统开发能力。
+3.加分项：
+-在CVPR/ICCV/ECCV/NeurIPS/ICML等顶会或顶级期刊发表过一作论文者优先；
+-有自动驾驶、机器人或AI大模型相关项目实践经验者优先；
+-熟悉大规模数据处理工具，有大规模分布式模型训练(千卡以上)经验者优先。
+4.其他要求：
+-对自动驾驶技术有强烈热情，具备优秀的学习能力与技术敏锐度；
+-逻辑清晰，能独立承担技术攻坚任务，同时具备良好的团队协作与沟通能力。",talent.baidu.com,https://talent.baidu.com/jobs/detail/GRADUATE/5ee89571-ad0b-4846-b4e2-37040b9cb1a9
+自动驾驶-感知算法工程师(VLM语义方向)-2026AIDU(J85296),百度,"北京市,上海市",未公开,CV|LLM|ML|Python,"-计算机、电子、应用数学、自动化等相关专业的硕士及以上学历；
+-具有良好的机器学习的理论基础，良好的数学基础以及分析解决问题的能力；
+-熟练掌握C++、Python编程语言，具备Linux下开发能力，具有良好的编程习惯和工程实现能力；
+-熟悉主要的图像深度学习模型方法，包括且不局限于3D卷积/稀疏卷积/transformer等网络结构以及对应训练经验；
+-熟悉LLM与VLM基础原理，训练方法，有训练经验者优先；
+-在计算机视觉或机器人相关领域顶级会议或期刊CVPR、ICCV、ICRA、IROS、PAMI等发表论文者优先；
+-良好的沟通表达能力和团队合作意识。",talent.baidu.com,https://talent.baidu.com/jobs/detail/GRADUATE/69b11b84-fe6c-4287-8502-b09b6d27faed
+自动驾驶-感知算法工程师(多模态障碍物检测方向)-2026AIDU(J85295),百度,"北京市,上海市",未公开,CV|LLM|ML|Multimodal|NLP|Python,"-计算机、电子、应用数学、自动化等相关专业的硕士及以上学历；
+-具有良好的机器学习的理论基础，良好的数学基础以及分析解决问题的能力；
+-熟练掌握C++、Python编程语言，具备Linux下开发能力，具有良好的编程习惯和工程实现能力；
+-熟悉主要的点云、图像深度学习模型方法，包括且不局限于3D卷积/稀疏卷积/transformer等网络结构以及检测跟踪、分割等任务设计，同时在BEV、Occupancy等端到端表达建模方面有一定的实践经验；
+-了解大语言模型或者视觉语言模型的工作原理、训练方法；
+-了解常见的自监督、半监督方法及对应的数据方案；
+-在计算机视觉或机器人相关领域顶级会议或期刊CVPR、ICCV、ICRA、IROS、PAMI等发表论文者优先；
+-良好的沟通表达能力和团队合作意识。",talent.baidu.com,https://talent.baidu.com/jobs/detail/GRADUATE/ef698f72-e6ad-480e-9438-446eaed91c76
+自动驾驶-深度学习决策规划算法工程师-2026AIDU(J85292),百度,"北京市,上海市",未公开,Agent|ML|PyTorch|Python|RL|TensorFlow,"-计算机科学、机器人学、控制工程、应用数学等相关专业硕士/博士在读，或具备同等研究经验；
+-熟练掌握深度强化学习（DRL）、模仿学习（Imitation Learning）、序列决策（POMDP）等方法的理论与实践；
+-熟悉PyTorch/TensorFlow框架，具备Python/C++编程能力及Linux开发经验；
+-了解经典决策规划算法（如A*、RRT*、MPC）或控制理论（如车辆动力学模型）；
+-熟悉自动驾驶决策规划任务（行为决策、轨迹生成、交互建模）及数据集（nuPlan、Waymo Motion Dataset）；
+-具备多智能体系统、博弈论、不确定性推理（Bayesian Networks）经验者优先。
+加分项：
+-在CoRL、ICRA、IV等机器人/自动驾驶顶会发表决策规划相关论文，或参与Apollo、Autoware等开源项目；
+-熟悉决策规划开源框架，有机器人路径规划（如无人机、机械臂）开发经验；
+软技能：
+-对复杂系统建模有强烈兴趣，具备严谨的逻辑思维与跨学科协作能力。",talent.baidu.com,https://talent.baidu.com/jobs/detail/GRADUATE/795d6cd1-4b53-4733-a553-a5b96bef9111
+视觉-多模态理解算法工程师-2026AIDU(J85299),百度,"北京市,上海市,深圳市",未公开,CV|ML|Multimodal|PaddlePaddle|PyTorch|Python,"-有推进人工智能的理想和使命感；
+-掌握计算机视觉和图像处理算法、常用深度学习算法，并在如下一个或多个相关方向有深入研究：多模态模型训练、文档多模态、开放域目标检测、模型压缩小型化等；
+-熟悉掌握C/C++、脚本语言编程(如Python、Shell等)、常用深度学习框架（例如：Pytorch、PaddlePaddle）；
+-具有良好的沟通能力，和良好的团队合作精神；
+-具有从事相关视觉、多模态算法研发经验，有丰富的产品系统落地经验；
+-在国际顶会或期刊（例如：CVPR, ICCV, ECCV, NIPS, ICML, AAAI, TPAMI, IJCV等）发表过论文者优先。",talent.baidu.com,https://talent.baidu.com/jobs/detail/GRADUATE/02041903-e913-46ab-b708-a86ccad950f2
+视觉-多模态生成算法工程师-2026AIDU(J85298),百度,"北京市,上海市,深圳市",未公开,CV|ML|Multimodal|PaddlePaddle|PyTorch|Python|TensorFlow,"-有推进人工智能的理想和使命感 ；
+-计算机科学、电子工程、数学等相关专业硕士及以上学历，面向26届毕业生；
+-熟悉 Python 编程语言，熟悉PyTorch/Paddle/TensorFlow/MXNet等框架之一；
+-熟悉常见的计算机视觉生成算法，对图像生成、图像编辑、风格迁移、视频生成、3D生成、数字人等方向有浓厚兴趣，并有一定的项目经验；
+-具备良好的学习能力和团队合作精神，能够积极主动地解决问题；
+-在CVPR、ICCV、ECCV、ICML、NeurIPS、COLT等计算机视觉、机器学习学术会议或期刊以第一作者发表过文章、有丰富项目经验优先。",talent.baidu.com,https://talent.baidu.com/jobs/detail/GRADUATE/a1b2c0a2-db62-41b9-a55f-2de13229cfda
+飞桨-AI异构计算研发工程师-2026AIDU(J85301),百度,"北京市,上海市,深圳市",未公开,CUDA|CV|ML|NLP|PaddlePaddle|Python|Search|TensorFlow,"精通以下一项或多项专业技能，或在相关领域具备丰富经验；
+专业技能：
+-热爱编程，精通C++/Python；
+-具有独立开发能力，对AI算法和主流框架有丰富的应用或开发经验；
+-精通GPU/ARM/MIPS/DSP等任意异构计算平台；
+-精通计算机体系结构，有汇编级别开发经验；
+-精通GPU/ARM/MIPS/DSP等异构计算平台的通信库；
+-精通MPI，对不同网络拓扑结构的通信算法及底层通信函数有深入研究，对RDMA，GPU direct等技术有了解；
+-对分布式计算有深入理解，特别是同步，异步等通信策略在AI计算中的应用。
+软素质：
+-目标驱动，并有探索精神；
+-团队协作及沟通能力；
+-具备分析和解决问题的能力；
+-有极强的学习能力和知识迁移能力。
+具有以下条件者优先：
+-精通PaddlePaddle、Caffe/Caffe2、MXNET、TensorFlow等开源框架，做过源码级优化移植等工作；
+-熟练使用Cublas、Cudnn、MIopen、OpenBlas、MKL、Eigen等主流计算库；
+-熟悉AI training通信过程，熟悉MPI，NCCL，RDMA，GPU Direct等通信技术；
+-精通CUDA/OpenCL开发，有SASS或PTX级别优化开发经验；
+-精通Neon或ARM-GPU开发，有过大小端并行计算优化经验及ARM-GPU协同开发经验；
+-精通常用硬件平台性能分析工具链，如CodeXL\NVVP\GPA等；
+-精通LLVM；
+-有Linux内核相关开发和优化经验。",talent.baidu.com,https://talent.baidu.com/jobs/detail/GRADUATE/cceb0c3a-80ef-467b-8664-a307158f2e86
+飞桨-机器学习/大模型算法研发工程师-2026AIDU(J85300),百度,"北京市,上海市,深圳市",未公开,CUDA|CV|LLM|ML|NLP|PaddlePaddle|Python|Search|TensorFlow,"精通以下一项或多项专业技能，或在相关领域具备丰富经验；
+专业技能：
+-热爱编程，精通C++/Python；
+-具有独立开发能力，对AI算法和主流框架有丰富的应用或开发经验；
+-精通GPU/ARM/MIPS/DSP等任意异构计算平台；
+-精通计算机体系结构，有汇编级别开发经验；
+-精通GPU/ARM/MIPS/DSP等异构计算平台的通信库；
+-精通MPI，对不同网络拓扑结构的通信算法及底层通信函数有深入研究，对RDMA，GPU direct等技术有了解；
+-对分布式计算有深入理解，特别是同步，异步等通信策略在AI计算中的应用。
+软素质：
+-目标驱动，并有探索精神；
+-团队协作及沟通能力；
+-具备分析和解决问题的能力；
+-有极强的学习能力和知识迁移能力。
+具有以下条件者优先：
+-精通PaddlePaddle、Caffe/Caffe2、MXNET、TensorFlow等开源框架，做过源码级优化移植等工作；
+-熟练使用Cublas、Cudnn、MIopen、OpenBlas、MKL、Eigen等主流计算库；
+-熟悉AI training通信过程，熟悉MPI，NCCL，RDMA，GPU Direct等通信技术；
+-精通CUDA/OpenCL开发，有SASS或PTX级别优化开发经验；
+-精通Neon或ARM-GPU开发，有过大小端并行计算优化经验及ARM-GPU协同开发经验；
+-精通常用硬件平台性能分析工具链，如CodeXL\NVVP\GPA等；
+-精通LLVM；
+-有Linux内核相关开发和优化经验。",talent.baidu.com,https://talent.baidu.com/jobs/detail/GRADUATE/849c84b9-6cce-4442-8bcd-1f2d40bd4815
+文心一言-大模型算法工程师-2026AIDU(J85302),百度,"北京市,深圳市",未公开,CV|LLM|ML|NLP|PaddlePaddle|PyTorch|Python|TensorFlow,"-具备机器学习/深度学习/自然语言处理/计算机视觉视觉的理论背景和实践经验；
+-熟练掌握Python编程语言以及Pytorch、Tensorflow、PaddlePaddle等其中一项深度学习开发框架；
+-具有较好的团队沟通合作能力、分析问题和解决问题的能力；
+-熟练掌握预训练模型的算法原理和实现细节、有大规模模型预训练实践经验、发表相关顶会论文者优先；
+-熟练掌握 Hadoop、Spark 等大数据处理框架。
+加分项：
+-有较强的竞赛成绩，获得过 ACM，NOI，NOIP 或其他商业代码竞赛的任意奖项；
+-有较强的学术比赛经验或者在知名数据集的 Leaderboard 上排名靠前；
+-有较强的代码能力，有高质量的中大型项目或个人开源项目的经验；
+-有较强的钻研精神，对部分语言、系统、算法有深刻的探索和理解。",talent.baidu.com,https://talent.baidu.com/jobs/detail/GRADUATE/7fd6a4cd-7caf-410f-a17d-ce2191240740
+深圳-AI异构计算工程师(J86070),百度,深圳市,未公开,CUDA|LLM|ML|PaddlePaddle|PyTorch|Python|TensorFlow,"-热爱编程和深度学习框架架构技术，精通C++/Python，具备快速学习能力；
+-具有独立开发能力，对AI算法和主流框架有丰富的应用和二次开发经验；
+-精通GPU/ARM/MIPS/DSP等任意异构计算平台；
+-精通计算机体系结构，有汇编级别开发经验；
+-有探索精神和出色的团队协作及沟通能力；
+具有以下条件者优先：
+-精通PaddlePaddle、Pytorch、TensorFlow等开源框架，做过源码级优化移植等工作；
+-对分布式计算有深入理解，特别是通信策略在AI计算中的应用；
+-熟练使用Cublas、Cudnn、MIopen、OpenBlas、MKL、Eigen等主流计算库；
+-精通CUDA、OpenCL和ARM-GPU等开发，有过并行计算优化协同开发经验；
+-熟悉AI training通信过程，熟悉MPI、NCCL、RDMA、GPU Direct等通信技术；
+-精通常用硬件平台性能分析工具链，如CodeXL\NVVP\GPA等；
+-精通LLVM、SVM等编译优化原理和具备相关实践经验；
+-有Linux内核相关开发和优化经验。",talent.baidu.com,https://talent.baidu.com/jobs/detail/GRADUATE/36fb1915-09c5-4173-aecb-99c21fbf395a
+深圳-代码大模型算法工程师（文心一言）(J86753),百度,深圳市,未公开,Agent|LLM|RL,"-具有优秀的代码能力和算法功底，在ACM/ICPC/NOI/IOI/Top coder 等比赛获奖者优先；
+-熟悉大模型领域的数据工程建设、预训练、SFT、RLHF等流程，具备实操经验及项目实践者优先
+-有一定的学术能力，发表过AI顶会论文或参与大模型开源项目者优先",talent.baidu.com,https://talent.baidu.com/jobs/detail/GRADUATE/63adac87-5e95-43b7-97c3-481573c73b24
+深圳-多模态理解算法研发工程师(J86141),百度,深圳市,未公开,CV|ML|Multimodal|PaddlePaddle|PyTorch|Python,"1、掌握计算机视觉和图像处理算法、常用深度学习算法，并在如下一个或多个相关方向有深入研究：多模态模型训练、文档多模态、开放域目标检测、模型压缩小型化等
+2、熟悉掌握C/C++、脚本语言编程(如Python、Shell等)、常用深度学习框架（例如：Pytorch、PaddlePaddle）
+3、具有良好的沟通能力，和良好的团队合作精神
+4、具有从事相关视觉、多模态算法研发经验，有丰富的产品系统落地经验
+5、在国际顶会或期刊（例如：CVPR, ICCV, ECCV, NIPS, ICML, AAAI, TPAMI, IJCV等）发表过论文者优先",talent.baidu.com,https://talent.baidu.com/jobs/detail/GRADUATE/4b4c1b7e-b19f-4961-9162-efffb1db7903
+深圳-大模型推理架构研发工程师(J86767),百度,深圳市,未公开,LLM|ML|PaddlePaddle|Python|Search|TensorFlow,"-热爱编程，精通C++/Python
+-具有独立开发能力，对AI算法和主流框架有丰富的应用或开发经验
+-精通GPU/ARM/MIPS/DSP等任意异构计算平台
+-精通计算机体系结构，有汇编级别开发经验
+-精通GPU/ARM/MIPS/DSP等异构计算平台的通信库
+软素质：
+-目标驱动，并有探索精神
+-团队协作及沟通能力
+-具备分析和解决问题的能力
+-有极强的学习能力和知识迁移能力
+具有以下条件者优先：
+-精通PaddlePaddle、Caffe/Caffe2、MXNET、TensorFlow等开源框架，做过源码级优化移植等工作",talent.baidu.com,https://talent.baidu.com/jobs/detail/GRADUATE/b15aa093-b4b4-4e63-b9b0-8123b3567c0c
+深圳-大模型算法工程师（文心一言）(J86133),百度,深圳市,未公开,CV|LLM|ML|NLP|PaddlePaddle|PyTorch|Python|TensorFlow,"-具备机器学习/深度学习/自然语言处理/计算机视觉视觉的理论背景和实践经验
+-熟练掌握Python编程语言以及Pytorch、Tensorflow、PaddlePaddle等其中一项深度学习开发框架
+-具有较好的团队沟通合作能力、分析问题和解决问题的能力
+-熟练掌握预训练模型的算法原理和实现细节、有大规模模型预训练实践经验、发表相关顶会论文者优先
+-熟练掌握 Hadoop、Spark 等大数据处理框架
+加分项
+-有较强的竞赛成绩，获得过 ACM，NOI，NOIP 或其他商业代码竞赛的任意奖项
+-有较强的学术比赛经验或者在知名数据集的 Leaderboard 上排名靠前
+-有较强的代码能力，有高质量的中大型项目或个人开源项目的经验
+-有较强的钻研精神，对部分语言、系统、算法有深刻的探索和理解",talent.baidu.com,https://talent.baidu.com/jobs/detail/GRADUATE/d1d0885d-2d8f-4ed0-8c20-1ac5969d22f5
+深圳-大模型算法研发工程师(J86780),百度,深圳市,未公开,CV|LLM|ML|Multimodal|NLP|PaddlePaddle|PyTorch|Python|TensorFlow,"-具备大模型预训练、对齐、任务调优等实际经验的优先
+-有一定的学术能力，发表过AI顶会论文、算法竞赛获奖或参与大模型开源项目优先
+-具备机器学习/深度学习/自然语言处理/计算机视觉视觉的理论背景和实践经验
+-熟练掌握Python编程语言以及Pytorch、Tensorflow、PaddlePaddle等其中一项深度学习开发框架
+-具有较好的团队沟通合作能力、分析问题和解决问题的能力，有责任心和自驱力",talent.baidu.com,https://talent.baidu.com/jobs/detail/GRADUATE/a28c1ebc-acc2-448f-8b58-ffa4df702854
+深圳-大模型训练架构研发工程师(J86761),百度,深圳市,未公开,CUDA|LLM|ML|Multimodal|NLP|PaddlePaddle,"-热爱大模型训练技术或者深度学习框架技术
+-计算机软件或相关专业硕士及以上学历
+-有Linux/Unix下开发经验，熟悉多线程编程、网络编程
+-熟悉大模型训练技术（高性能，算法策略，集群容错）或优化技术熟悉CUDA编程，高性能优化者优先
+-了解飞桨或其他深度学习分布式训练框架技术如DeepSpeed，Megatron等经验者优先
+-优秀的分析问题和解决问题的能力，对解决具有挑战性问题充满激情
+-思路清晰，具备良好的沟通能力和理解能力
+-工作积极主动，具有强烈的责任心
+-良好的团队合作精神",talent.baidu.com,https://talent.baidu.com/jobs/detail/GRADUATE/6e098722-133d-4ef8-92fd-2902937ccd7c
+深圳-跨模态生成算法研发工程师(J86789),百度,深圳市,未公开,CV|ML|Multimodal|NLP|PaddlePaddle|PyTorch|TensorFlow,"-深度学习/机器学习、计算机视觉、多模态学习、自然语言处理等相关专业
+-熟练掌握深度学习技术和基础理论，熟练使用pytorch/tensorflow/paddlepaddle等至少一种主流深度学习框架
+-能够独立实现前沿模型，有CV/NLP/ML顶会发表经验者（CVPR/ICCV/ECCV/AAAI/ACL/EMNLP/NeurIPS等）优先
+-对多模态学习有深入理解和实践，有数字人、多模态预训练、图像/视频/3D生成方向经验者优先
+-具备极强的代码能力，编程比赛和学术评测竞赛高名次（ACM/Kaggle等）者优先
+-有良好的自我学习能力及自驱力，对前沿领域有强探索欲，有团队合作精神",talent.baidu.com,https://talent.baidu.com/jobs/detail/GRADUATE/fab2b026-cbc2-45ce-8cc9-bf22fd8b6c81
+深圳-跨模态算法研发工程师（文心一言）(J86784),百度,深圳市,未公开,CV|ML|Multimodal|NLP|PaddlePaddle|PyTorch|TensorFlow,"-深度学习/机器学习、多模态学习、自然语言处理、计算机视觉等相关专业
+-熟练掌握深度学习技术和基础理论，熟练使用pytorch/tensorflow/paddlepaddle等至少一种主流深度学习框架
+-能够独立实现前沿模型，有NLP/CV/ML顶会发表经验者（ACL/EMNLP/CVPR/ICCV/NeurIPS等）优先
+-对多模态学习有深入理解和实践，有多模态预训练、图像生成、视频生成方向经验者优先
+-具备极强的代码能力，编程比赛和学术评测竞赛高名次（ACM/Kaggle等）者优先
+-有良好的自我学习能力及自驱力，对前沿领域有强探索欲，有团队合作精神",talent.baidu.com,https://talent.baidu.com/jobs/detail/GRADUATE/daeebdb2-c339-43f4-8cda-3d822406eef7
